@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="media/banner.jpg" alt="Banner" width="100%" style="display:block;" />
+</p>
+
 # Thadli Guerra Ibarra
 
 **Ingeniero de Automatización y Datos** | Python · SQL · ETL · Power BI | WMS & Supply Chain
