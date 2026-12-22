@@ -13,7 +13,6 @@
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=selenium&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
-
 <p align="left">
   <a href="https://linkedin.com/in/thadliguerra">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
