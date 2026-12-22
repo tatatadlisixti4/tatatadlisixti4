@@ -12,7 +12,7 @@ Ingeniero Civil Informático con +5 años de experiencia operacional en retail (
 ---
 
 ## 🛠️ Stack Principal
-- **Lenguajes:** Python (pandas, Playwright), SQL, TypeScript / Node.js, PowerShell, Git, Linux
+- **Lenguajes:** Python (Pandas, Playwright), SQL, TypeScript / Node.js, PowerShell, Git, Linux
 - **Datos & BI:** PostgreSQL, ETL, Power BI, Power Query, Modelado Relacional, Excel
 - **Automatización & Integración:** APIs REST, Automatización Web (Playwright), Parseo XML, Integración de Sistemas
 - **Sistemas & Logística:** WMS (GetPoint ATC), Oracle, Zebra ZPL, DataMatrix, DUN14, SLA, Logística Inversa
