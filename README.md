@@ -29,3 +29,10 @@ Pipeline y automatización modular que replica el flujo de logística inversa de
 ### 📦 E-commerce Returns Tracker
 Herramienta en Python para trazabilidad de devoluciones e-commerce: procesamiento de estados masivos, extracción de detalle y generación de etiquetas.
 - **Stack:** Python, Playwright, Pandas, CSV
+
+---
+
+## 📂 Proyectos documentados
+- [Automatización y Logística Inversa (desensibilizado)](https://github.com/tatatadlisixti4/proyectos-logistica-dbs)
+- [Portafolio Actual](https://thadli-guerra.netlify.app/)
+- [Portfolio Desarrollo Web](https://thadli-guerra-old.netlify.app/)
