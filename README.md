@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/images.jpg" alt="Banner" width="100%" height="420" style="object-fit: cover; object-position: center;"  />
+  <img src="media/images.jpg" alt="Banner" width="100%"  />
 </p>
 
 # Thadli Guerra Ibarra
