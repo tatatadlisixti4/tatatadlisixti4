@@ -2,12 +2,15 @@
   <img src="media/images.jpg" alt="Banner" width="100%"  />
 </p>
 
-# Thadli Guerra Ibarra
+# ✌️Hola, me llamo Thadli Guerra
 
 **Ingeniero de Automatización y Datos** | Python · SQL · ETL · Power BI | WMS & Supply Chain
 
-Ingeniero Civil Informático con +5 años de experiencia operacional en retail (prevención de pérdidas, control de inventario, logística inversa) y experiencia desarrollando plataformas internas, pipelines ETL y automatizaciones sobre WMS y sistemas corporativos.
+Soy Ingeniero Civil Informático con +5 años de experiencia operacional en retail (prevención de pérdidas, control de inventario, logística inversa) y experiencia desarrollando plataformas internas, pipelines ETL y automatizaciones sobre WMS y sistemas corporativos. Antes de mi estadía en DBS estuve enfocado en el desarrollo web fullstack, que hoy retomé para actualizar mi portafolios. Podríamos decir que tengo un perfil híbrido, ya que me sigue apasionando tanto el mundo web como el de los datos.
 
+Estuve en un magíster de ciencias de la computación, pero me retiré después del primer semestre porque todo se reducía al mundo de la academia, y lo mío es, dentro de todo, programar y trabajar con sistemas, no los papers ni el quehacer académico.
+
+### 📬 Contacto
 - 📍 Santiago, Chile (Presencial / Híbrido / Remoto)
 - 📫 thadlig@outlook.com
 - 💼 [LinkedIn](https://linkedin.com/in/thadliguerra)
