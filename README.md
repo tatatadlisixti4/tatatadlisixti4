@@ -1,16 +1,34 @@
-## Hi there 👋
+# Thadli Guerra Ibarra
 
-<!--
-**tatatadlisixti4/tatatadlisixti4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingeniero de Automatización y Datos** | Python · SQL · ETL · Power BI | WMS & Supply Chain
 
-Here are some ideas to get you started:
+Ingeniero Civil Informático con +5 años de experiencia operacional en retail (prevención de pérdidas, control de inventario, logística inversa) y experiencia desarrollando plataformas internas, pipelines ETL y automatizaciones sobre WMS y sistemas corporativos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📍 Santiago, Chile (Presencial / Híbrido / Remoto)
+- 📫 thadlig@outlook.com
+- 💼 [LinkedIn](https://linkedin.com/in/thadliguerra)
+
+---
+
+## 🛠️ Stack Principal
+- **Lenguajes:** Python (pandas, Playwright), SQL, TypeScript / Node.js, PowerShell, Git, Linux
+- **Datos & BI:** PostgreSQL, ETL, Power BI, Power Query, Modelado Relacional, Excel
+- **Automatización & Integración:** APIs REST, Automatización Web (Playwright), Parseo XML, Integración de Sistemas
+- **Sistemas & Logística:** WMS (GetPoint ATC), Oracle, Zebra ZPL, DataMatrix, DUN14, SLA, Logística Inversa
+
+---
+
+## 📌 Proyectos Destacados
+
+### 🔄 Reverse Logistics ETL & Automation (Arquitectura desensibilizada)
+Pipeline y automatización modular que replica el flujo de logística inversa de un centro de distribución: auditoría por escaneo, integración multi-fuente (WMS, facturación XML, e-commerce), generación de rótulos ZPL y carga a PostgreSQL para analítica en Power BI.
+- **Stack:** Python, Playwright, pandas, PostgreSQL, Power BI, XML Parsing, ZPL
+- **Impacto (referencia real):** Reducción de ~2 horas a <10 minutos por devolución en el ciclo manual.
+
+### 📦 E-commerce Returns Tracker
+Herramienta en Python para trazabilidad de devoluciones e-commerce: procesamiento de estados masivos, extracción de detalle y generación de etiquetas.
+- **Stack:** Python, Playwright, pandas, CSV
+
+---
+
+*Nota: Por confidencialidad de las empresas, los repositorios públicos contienen implementaciones desensibilizadas con datos mock que reflejan la arquitectura y decisiones técnicas de los sistemas reales.*
