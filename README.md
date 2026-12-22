@@ -7,6 +7,7 @@ Ingeniero Civil Informático con +5 años de experiencia operacional en retail (
 - 📍 Santiago, Chile (Presencial / Híbrido / Remoto)
 - 📫 thadlig@outlook.com
 - 💼 [LinkedIn](https://linkedin.com/in/thadliguerra)
+- 🌐 [Portafolio](https://thadli-guerra.netlify.app/)
 
 ---
 
