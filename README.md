@@ -5,15 +5,12 @@
 # ✌️Hola, me llamo Thadli Guerra
 
 **Ingeniero de Automatización y Datos** | Python · SQL · ETL · Power BI | WMS & Supply Chain
-<p>
-  <img src="https://img.shields.io/badge/Disponible%20para%20trabajar-brightgreen?style=for-the-badge" />
-</p>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=codeforces&logoColor=black" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=selenium&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
@@ -52,6 +49,7 @@ Herramienta en Python para trazabilidad de devoluciones e-commerce: procesamient
 ---
 
 ## 📂 Proyectos documentados
+
 - [Automatización y Logística Inversa (desensibilizado)](https://github.com/tatatadlisixti4/proyectos-logistica-dbs)
 - [Portafolio Actual](https://thadli-guerra.netlify.app/)
 - [Portfolio Desarrollo Web](https://thadli-guerra-old.netlify.app/)
@@ -60,5 +58,5 @@ Herramienta en Python para trazabilidad de devoluciones e-commerce: procesamient
 
 ## 🎓 Formación
 
-- **Ingeniero Civil Informático** – [Universidad Católica del Maule]
-- **Magíster en Ciencias de la Computación** *(primer semestre cursado)* – [Universidad Católica del Maule]
+- **Ingeniero Civil Informático** – Universidad Católica del Maule
+- **Magíster en Ciencias de la Computación** *(primer semestre cursado)* – Universidad Católica del Maule
