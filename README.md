@@ -21,9 +21,9 @@ Ingeniero Civil Informático con +5 años de experiencia operacional en retail (
 
 ## 📌 Proyectos Destacados
 
-### 🔄 Reverse Logistics ETL & Automation (Arquitectura desensibilizada)
+### 🔄 Reverse Logistics ETL & Automation
 Pipeline y automatización modular que replica el flujo de logística inversa de un centro de distribución: auditoría por escaneo, integración multi-fuente (WMS, facturación XML, e-commerce), generación de rótulos ZPL y carga a PostgreSQL para analítica en Power BI.
-- **Stack:** Python, Playwright, pandas, PostgreSQL, Power BI, XML Parsing, ZPL
+- **Stack:** Python, Playwright, Faker, Pandas, PostgreSQL, Power BI, XML Parsing, ZPL
 - **Impacto (referencia real):** Reducción de ~2 horas a <10 minutos por devolución en el ciclo manual.
 
 ### 📦 E-commerce Returns Tracker
