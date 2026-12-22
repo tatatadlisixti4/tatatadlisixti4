@@ -14,6 +14,17 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
+<p align="left">
+  <a href="https://linkedin.com/in/thadliguerra">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:thadlig@outlook.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://thadli-guerra.netlify.app/">
+    <img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=netlify&logoColor=white" />
+  </a>
+</p>
 
 Soy Ingeniero Civil Informático con +5 años de experiencia operacional en retail (prevención de pérdidas, control de inventario, logística inversa) y experiencia desarrollando plataformas internas, pipelines ETL y automatizaciones sobre WMS y sistemas corporativos. Antes de mi estadía en DBS estuve enfocado en el desarrollo web fullstack, que hoy retomé para actualizar mi portafolios. Podríamos decir que tengo un perfil híbrido, ya que me sigue apasionando tanto el mundo web como el de los datos.
 
@@ -35,7 +46,7 @@ Estuve en un magíster de ciencias de la computación, pero me retiré después 
 
 ---
 
-## 📌 Proyectos Destacados
+## 📌 Proyectos Destacados (privado / desensibilizado)
 
 ### 🔄 Reverse Logistics ETL & Automation
 Pipeline y automatización modular que replica el flujo de logística inversa de un centro de distribución: auditoría por escaneo, integración multi-fuente (WMS, facturación XML, e-commerce), generación de rótulos ZPL y carga a PostgreSQL para analítica en Power BI.
@@ -48,7 +59,7 @@ Herramienta en Python para trazabilidad de devoluciones e-commerce: procesamient
 
 ---
 
-## 📂 Proyectos documentados
+## 📚 Repositorios y enlaces
 
 - [Automatización y Logística Inversa (desensibilizado)](https://github.com/tatatadlisixti4/proyectos-logistica-dbs)
 - [Portafolio Actual](https://thadli-guerra.netlify.app/)
